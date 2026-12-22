@@ -1,0 +1,27 @@
+{
+  "name": "brownout",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Keep an island city lit from 3 pm to midnight. A small game about how power really flows.",
+  "author": "Niño Redoble",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/familjen-grotesk": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
